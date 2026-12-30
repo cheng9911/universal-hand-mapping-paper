@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#f2f5f9">
   <title>Shared Motion Representation for Cross-Morphology Human Hand Retargeting</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=results1">
+  <link rel="stylesheet" href="styles.css?v=hardware2">
   <script src="site.js?v=results1" defer></script>
   <script type="module" src="explorer.js?v=figure"></script>
 </head>
@@ -102,7 +102,39 @@
           <figcaption>Hardware setup for the two robot hands</figcaption>
         </figure>
       </div>
-      <div class="demos hardware-reels" aria-label="Hardware demonstrations">
+      <h3>Real-world teleoperation</h3>
+      <div class="demos hardware-reels live-reels">
+        <figure class="demo">
+          <div class="demo-screen" data-player>
+            <div class="demo-poster">
+              <img src="assets/linkerhand-live.webp" width="1280" height="720" alt="An operator and LinkerHand L20 extend their thumbs, index fingers and little fingers." loading="lazy">
+              <a class="play" href="assets/linkerhand-live.mp4" aria-label="Play LinkerHand L20 teleoperation video">
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M8 4v16l13-8z"/></svg>
+              </a>
+            </div>
+            <video hidden controls playsinline preload="none" width="1280" height="720" poster="assets/linkerhand-live.webp" aria-label="LinkerHand L20 teleoperation video">
+              <source src="assets/linkerhand-live.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption><strong>LinkerHand L20</strong><span>Video · 17 s</span></figcaption>
+        </figure>
+        <figure class="demo">
+          <div class="demo-screen" data-player>
+            <div class="demo-poster">
+              <img src="assets/inspire-live.webp" width="1280" height="720" alt="An operator spreads their fingers beside the open Inspire hand.">
+              <a class="play" href="assets/inspire-live.mp4" aria-label="Play Inspire teleoperation video">
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M8 4v16l13-8z"/></svg>
+              </a>
+            </div>
+            <video hidden controls playsinline preload="none" width="1280" height="720" poster="assets/inspire-live.webp" aria-label="Inspire teleoperation video">
+              <source src="assets/inspire-live.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption><strong>Inspire</strong><span>Video · 20 s</span></figcaption>
+        </figure>
+      </div>
+      <h3>Pose comparisons from the paper</h3>
+      <div class="demos hardware-reels">
         <figure class="demo">
           <div class="demo-screen" data-player>
             <div class="demo-poster">

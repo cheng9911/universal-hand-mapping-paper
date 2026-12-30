@@ -85,6 +85,8 @@ button:disabled {opacity:.6;cursor:default}
 #demos .note {max-width:800px;margin:auto}
 .hardware-layout,.hardware-reels,.findings {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4%}
 .hardware-layout {align-items:center;margin-bottom:20px}
+#hardware h3 {margin:24px 0 12px;font-size:var(--lead);font-weight:600}
+.live-reels .play {inset:auto auto 12px 12px;translate:none}
 .setup {max-width:440px;justify-self:end}
 .setup figcaption,.expandable figcaption {text-align:center;font-size:var(--small);color:var(--muted)}
 .expandable {margin-top:16px}
